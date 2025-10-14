@@ -1,50 +1,40 @@
-# 👋 ¡Hola! Soy Luciano Bidart
+<!-- Banner principal -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E90FF,100:6A5ACD&height=200&section=header&text=Luciano%20Bidart%20👨‍💻&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
+</p>
 
-💻 **Desarrollador Web Junior | Programador en JavaScript | Apasionado por el aprendizaje continuo**
-
-Soy un **Desarrollador Web Junior** con gran interés en crear soluciones digitales eficientes, modernas y funcionales.  
-Actualmente me estoy formando en **programación y desarrollo web**, con foco en tecnologías **frontend y backend**.  
-Además, cuento con formación en **Comercio Exterior y Logística**, lo que me aporta una visión analítica, organizada y orientada a resultados.
+<h3 align="center">💻 Desarrollador Web Junior | Programador en JavaScript | Apasionado por el aprendizaje continuo</h3>
 
 ---
 
-## 🚀 Tecnologías que manejo
-- **Lenguajes:** JavaScript, HTML, CSS, Java (en práctica)
-- **Herramientas:** Git, GitHub, VS Code, Squarespace  
-- **Bases de datos:** MySQL  
-- **Conceptos:** POO, APIs, Backend, Frontend, Control de versiones, buenas prácticas de código
+### 👋 ¡Hola! Soy Luciano Bidart
+
+Soy un **Desarrollador Web Junior** enfocado en crear soluciones digitales modernas y funcionales.  
+Actualmente me encuentro aprendiendo y mejorando mis habilidades en **programación web**, tanto **frontend** como **backend**.  
+Además, cuento con formación en **Comercio Exterior y Logística**, lo que me aporta una visión estratégica, organizada y orientada a resultados.
+
+---
+
+## 🚀 Tecnologías y herramientas
+
+<p align="center">
+  <!-- Lenguajes -->
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <br/>
+  <!-- Herramientas -->
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
 
 ---
 
 ## 🌱 Actualmente aprendiendo
 - Desarrollo **Full Stack**
-- **Node.js** y manejo avanzado de **bases de datos**
-- Diseño web responsivo y optimización de rendimiento
+- **Node.js** y bases de datos relacionales
+- Buenas prácticas de **backend** y
 
----
-
-## 🧩 Proyectos destacados
-- 🔹 **Sistema de gestión de usuarios (Java)** → Proyecto con POO, manejo de excepciones y Maven.  
-- 🔹 **Página web personal (HTML, CSS, JS)** → Landing page moderna con diseño responsive.  
-- 🔹 **Mini apps de práctica** → Ejercicios y proyectos pequeños en JavaScript (DOM, funciones, eventos).  
-
----
-
-## 🌍 Sobre mí
-Soy una persona **proactiva, responsable y curiosa**, con ganas de seguir aprendiendo y creciendo en el mundo de la tecnología.  
-Busco oportunidades donde pueda **aportar mis conocimientos como Desarrollador Web Junior**, mejorar constantemente y trabajar en proyectos reales.
-
-📫 **Contáctame:**  
-- 📧 Email: [bidartluciano02@gmail.com](mailto:bidartluciano02@gmail.com)  
-- 💼 LinkedIn: [linkedin.com/in/lucianobidart](https://goo.su/IVxuSJ)
-
----
-
-## 📊 Estadísticas de mi GitHub
-![Luciano's GitHub stats](https://github-readme-stats.vercel.app/api?username=LucianoBidart&show_icons=true&theme=tokyonight)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=LucianoBidart&layout=compact&theme=tokyonight)
-
----
-
-⭐ *"El aprendizaje constante es la clave para transformar las ideas en resultados."*
